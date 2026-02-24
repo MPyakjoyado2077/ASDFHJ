@@ -14,7 +14,7 @@ public class EnrollmentService : IEnrollmentService
         connection.Open();
         {
             string sql =
-                @$"Insert into enrollments (Enrollmentid, courseid, enrolledat, ispaid)
+                @$"Insert into enrollments (studentid, courseid, enrolledat, ispaid)
             Values (@studentId, @courseId, @enrolledAt, @isPaid)";
 
             using (var command = new NpgsqlCommand(sql, connection))
