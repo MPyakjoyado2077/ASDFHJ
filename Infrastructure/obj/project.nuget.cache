@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "dgSpecHash": "K8DUaLoXFZU=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\user\\Desktop\\adonetsql\\day4\\Hometask\\Infrastructure\\Infrastructure.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\user\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.2\\microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512",
+    "C:\\Users\\user\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\8.0.2\\microsoft.extensions.logging.abstractions.8.0.2.nupkg.sha512",
+    "C:\\Users\\user\\.nuget\\packages\\npgsql\\9.0.4\\npgsql.9.0.4.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "message": "Произошла ошибка при получении данных уязвимости пакета: Не удалось загрузить индекс службы для источника https://api.nuget.org/v3/index.json.",
+      "projectPath": "C:\\Users\\user\\Desktop\\adonetsql\\day4\\Hometask\\Infrastructure\\Infrastructure.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\user\\Desktop\\adonetsql\\day4\\Hometask\\Infrastructure\\Infrastructure.csproj",
+      "targetGraphs": []
+    }
+  ]
+}
